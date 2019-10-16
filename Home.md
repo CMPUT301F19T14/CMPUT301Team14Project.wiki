@@ -1,1 +1,1 @@
-Welcome to the CMPUT301Team14Project wiki!
+# Welcome to the CMPUT301Team14Project wiki!
