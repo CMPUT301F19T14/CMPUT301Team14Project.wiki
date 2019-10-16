@@ -1,10 +1,13 @@
+# Glossary and information Sources
+
+## Definition of special terminologies in the application domain
 Accept: Accept button is used for user to accept the request from other users to follow him/her. 
 
-Color tag: Color tag is predefined and it is used to represent one kind of mood.
+1. Color tag: Color tag is predefined and it is used to represent one kind of mood.
 
-Comment: For each mood event, user can add comments to describe the mood event. It is optional. The comment should be no more than 20 characters or 3 words.
+2. Comment: For each mood event, user can add comments to describe the mood event. It is optional. The comment should be no more than 20 characters or 3 words.
 
-Date time: For each mood event, it has the current date and time when the user post a mood event.
+3. Date time: For each mood event, it has the current date and time when the user post a mood event.
 
 Decline: Decline button is used for user to refuse the request from other users to follow him/her.
 
