@@ -13,15 +13,15 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ***
 
-## Team Members:
-Liyao Jiang liyao1@ualberta.ca
+## Team CMPUT301F19T14 Members:
+Liyao Jiang    liyao1@ualberta.ca
 
-Xiaojie Xing xiaojie1@ualberta.ca
+Xiaojie Xing   xiaojie1@ualberta.ca
 
-Xianda Xu xianda@ualberta.ca
+Xianda Xu      xianda@ualberta.ca
 
-Zhaoan Guo zhaoan@ualberta.ca
+Zhaoan Guo     zhaoan@ualberta.ca
 
-Shixiong Gao shixiong@ualberta.ca
+Shixiong Gao   shixiong@ualberta.ca
 
-Ye Wang ye7@ualberta.ca
+Ye Wang        ye7@ualberta.ca
