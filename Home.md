@@ -165,13 +165,15 @@ Ye Wang        ye7@ualberta.ca
   - US 02.03.01 [add social situation]
   - US 04.01.01 [view mood history]
 - Build Unit Test for User event related classes
+- Build UI Test for Login, Register, Add Mood, User Profile Activities
 
 ###### Shixiong Gao:
 
 - Implement count the number of mood event in mood history
   - US 04.01.01 [view mood history]
+- Build UI Test for follower and following related activity
 
 ###### Ye Wang :
 
 - Upgrade the search UI
-- Write Documentation For Man, Sign In, Register, Profile, Search Activity.
+- Write Documentation For Main, Sign In, Register, Profile, Search Activity.
