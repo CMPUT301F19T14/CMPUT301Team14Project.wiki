@@ -57,8 +57,8 @@ Ye Wang        ye7@ualberta.ca
 
 ###### Xianda Xu:
 
-- Draw Home, Add, Search, Profile, Notification Skeleton UI with Navigation Bar.
-- Created Home, Add, Search, Profile, Notification Skeleton Activity.
+- Create Home, Add, Search, Profile, Notification Skeleton UI with Navigation Bar.
+- Create Home, Add, Search, Profile, Notification Skeleton Activity. And implement transitions among activities.
 
 ###### Zhaoan Guo:
 
@@ -67,7 +67,7 @@ Ye Wang        ye7@ualberta.ca
 
 ###### Shixiong Gao:
 
-- 
+- learn the use of database, and setup testing structure database
 
 ###### Ye Wang :
 
@@ -78,11 +78,11 @@ Ye Wang        ye7@ualberta.ca
 ##### Sprint 2 (Lab Week 8):
 ###### Group Discussion and Group Tasks:
 
-- Update UML
+- Update UML, update backlog
 
 ###### Liyao Jiang:
 
-- 
+- create mood related classes
 
 ###### Xiaojie Xing:
 
@@ -90,18 +90,18 @@ Ye Wang        ye7@ualberta.ca
 
 ###### Xianda Xu:
 
-- 
+- Implement navigation drawer to access user information
 ###### Zhaoan Guo:
-- 
+- create user related classes 
 
 ###### Shixiong Gao:
 
-- Implement Display User Follower and Following Count
-- Implement Display User Follower and Following List
+- Implement User Follower and Following Count, accessing data from firebase
+- Implement User Follower and Following List, accessing data from firebase
 
 ###### Ye Wang :
 
-- Implement Search Functionality
+- Implement user search functionality based on database
 
 
 
@@ -111,28 +111,33 @@ Ye Wang        ye7@ualberta.ca
 
 ###### Group Discussion and Group Tasks:
 
-- Update UML
+- Update UML, maintain project wiki
 
 ###### Liyao Jiang:
 
-- 
+- Implement mood event addition, with multiple field to choose contents and predefined color and emoji
+- Testing
 
 ###### Xiaojie Xing:
 
-- 
+- fixed the follow list for new registered users, so that follower and following number can be empty.
+- documentation
 
 ###### Xianda Xu:
 
-- 
+- upgrade the selfactivity for user profile
+- documentation
 
 ###### Zhaoan Guo:
 
-- 
+- Implement the mood event list, with the capabilities of viewing details, editing mood event, deleting the mood event
+- Testing
 
 ###### Shixiong Gao:
 
-- 
+- count the number of mood event in mood history
 
 ###### Ye Wang :
 
-- 
+- upgrade the search UI
+- documentation
