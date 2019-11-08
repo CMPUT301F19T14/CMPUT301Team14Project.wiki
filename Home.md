@@ -36,8 +36,6 @@ Ye Wang        ye7@ualberta.ca
 
 #### Project Part3 Sprint Planning Summary:
 
-
-
 ##### Sprint 1 (Lab Week 7):
 
 ###### Group Discussion and Group Tasks:
@@ -49,95 +47,131 @@ Ye Wang        ye7@ualberta.ca
 ###### Liyao Jiang:
 
 - Research Google Map API
+  - US 06.03.01 [map friends' mood event]
+  - US 06.02.01 [map my mood events]
 
 ###### Xiaojie Xing:
 
 - Research Firebase AUTH Integration
+- Update Sprint Planning Document
 - Login and Register Demo
+  - US 03.01.01 [add profile]
 
 ###### Xianda Xu:
 
 - Create Home, Add, Search, Profile, Notification Skeleton UI with Navigation Bar.
 - Create Home, Add, Search, Profile, Notification Skeleton Activity. And implement transitions among activities.
+- Update Sprint Planning Document
 
 ###### Zhaoan Guo:
 
 - Research Firebase AUTH Integration
 - Login and Register Demo
+  - US 03.01.01 [add profile]
 
 ###### Shixiong Gao:
 
-- learn the use of database, and setup testing structure database
+- Learn the use of database, and setup testing structure database
 
 ###### Ye Wang :
 
 - Draw Login and Register Activity UI
+  - US 03.01.01 [add profile]
+- Draw Search Activity UI
+  - US 05.01.01 [send following requests]
 
 
 
 ##### Sprint 2 (Lab Week 8):
 ###### Group Discussion and Group Tasks:
 
-- Update UML, update backlog
+- Update UML and backlog
+- Start Writing Code Documentation
 
 ###### Liyao Jiang:
 
-- create mood related classes
+- Start Design mood related classes with Zhaoan Guo
 
 ###### Xiaojie Xing:
 
 - Implement Login and Register Activity Functionality
+  - US 03.01.01 [add profile]
+- Update Sprint Planning Document
 
 ###### Xianda Xu:
 
-- Implement navigation drawer to access user information
+- Research navigation drawer to access user information
+- Update Sprint Planning Document
 ###### Zhaoan Guo:
-- create user related classes 
+- Start Design user related classes with Liyao Jiang
 
 ###### Shixiong Gao:
 
 - Implement User Follower and Following Count, accessing data from firebase
 - Implement User Follower and Following List, accessing data from firebase
+  - US 05.01.01 [send following requests]
+  - US 05.02.01 [grant the following requests]
 
 ###### Ye Wang :
 
 - Implement user search functionality based on database
 
+  - US 05.01.01 [send following requests]
+  - US 05.02.01 [grant the following requests]
 
+  
 
 ##### Sprint 3 (Lab Week 9):
 
-- Update UML
-
 ###### Group Discussion and Group Tasks:
 
-- Update UML, maintain project wiki
+- Update UML and Project Back log
+- Update project wiki
+- Update Code Documentation
 
 ###### Liyao Jiang:
 
 - Implement mood event addition, with multiple field to choose contents and predefined color and emoji
-- Testing
+  - US 01.01.01 [add mood event to mood history]
+  - US 01.02.01 [add Emoticons and its colors]
+  - US 01.03.01 [view mood event and details]
+  - US 01.04.01 [edit the mood event details]
+  - US 01.05.01 [delete mood event]
+  - US 02.01.01 [add explanation]
+  - US 02.03.01 [add social situation]
+  - US 04.01.01 [view mood history]
+- Build Unit Test for mood event related classes
 
 ###### Xiaojie Xing:
 
-- fixed the follow list for new registered users, so that follower and following number can be empty.
-- documentation
+- Fixed the follow list for new registered users, so that follower and following number can be empty.
+  - US 03.01.01 [add profile]
+- Update Sprint Planning Document
 
 ###### Xianda Xu:
 
-- upgrade the selfactivity for user profile
-- documentation
+- Upgrade the Self Activity UI for user profile
+- Update Sprint Planning Document
 
 ###### Zhaoan Guo:
 
 - Implement the mood event list, with the capabilities of viewing details, editing mood event, deleting the mood event
-- Testing
+  - US 01.01.01 [add mood event to mood history]
+  - US 01.02.01 [add Emoticons and its colors]
+  - US 01.03.01 [view mood event and details]
+  - US 01.04.01 [edit the mood event details]
+  - US 01.05.01 [delete mood event]
+  - US 02.01.01 [add explanation]
+  - US 02.03.01 [add social situation]
+  - US 04.01.01 [view mood history]
+- Build Unit Test for User event related classes
 
 ###### Shixiong Gao:
 
-- count the number of mood event in mood history
+- Implement count the number of mood event in mood history
+  - US 04.01.01 [view mood history]
 
 ###### Ye Wang :
 
-- upgrade the search UI
-- documentation
+- Upgrade the search UI
+- Write Documentation For Man, Sign In, Register, Profile, Search Activity.
