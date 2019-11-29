@@ -177,3 +177,115 @@ Ye Wang        ye7@ualberta.ca
 
 - Upgrade the search UI
 - Write Documentation For Main, Sign In, Register, Profile, Search Activity.
+
+### Project Part4 Deliverables
+- [Project Code Base](https://github.com/CMPUT301F19T14/CMPUT301Team14Project)
+- [Project Backlog / Scrum Board](https://trello.com/b/wfnF5fmc)
+- [UML Diagrams](https://github.com/CMPUT301F19T14/CMPUT301Team14Project/wiki/UML)
+- [Story Board](https://github.com/CMPUT301F19T14/CMPUT301Team14Project/wiki/ProjectStoryBoard)
+- [Glossary](https://github.com/CMPUT301F19T14/CMPUT301Team14Project/wiki/Glossary)
+- [Licence](https://github.com/CMPUT301F19T14/CMPUT301Team14Project/wiki/License)
+
+#### Project Part4 Feedback:
+
+- Change comment validation method
+- Show fixed color and mood combination in mood addition activity
+- Show readable time string
+- Sort mood events in reverse time order
+
+#### Project Part4 Sprint Planning Summary:
+
+##### Sprint 4 (Lab Week 10):
+
+###### Group Discussion and Group Tasks:
+
+- Distribute workload, and divides 6 people into 3 groups
+- Small patches for last deliverables
+- Decide basic OOP design
+
+###### Liyao Jiang and Zhaoan Guo:
+
+- Change mood events Icon according to mood contents
+- Change mood color according to mood event
+- Change comment limitation
+- Change Search view to show relations
+
+- Send message between users
+  - US 05.01.01 [send following requests]
+  - US 05.02.01 [grant the following requests]
+  - US 05.03.01 [showing friends' mood event]
+  - US 06.01.01 [add location]
+
+###### Xiaojie Xing and Ye Wang :
+
+- Fixed the follow list for new registered users, so that follower and following number can be empty.
+  - US 03.01.01 [add profile]
+- Update Sprint Planning Document
+- Able to upload image
+
+###### Xianda Xu and Shixiong Gao:
+
+- Able to get permission to local storage
+
+##### Sprint 5 (Lab Week 11):
+
+###### Group Discussion and Group Tasks:
+
+- Distribute workload, and divides 6 people into 3 groups
+- Small patches for last deliverables
+- Decide basic OOP design
+
+###### Liyao Jiang and Zhaoan Guo:
+
+- Send message between users
+  - US 05.01.01 [send following requests]
+  - US 05.02.01 [grant the following requests]
+  - Show user name instead of user ID
+
+###### Xiaojie Xing and Ye Wang :
+
+- Change UML in Add activity to include location information 
+- Setup Google Map API
+- Able to get current location
+- Create basic marker on map
+
+###### Xianda Xu and Shixiong Gao:
+
+- Able to push url to database
+- Show image in view activity
+- Implement deletion functionality from Database
+- Able to retrieve image from Database
+
+##### Sprint 6 (Lab Week 12):
+
+###### Group Discussion and Group Tasks:
+
+- Distribute workload, and divides 6 people into 3 groups
+- Small patches for last deliverables
+- Decide basic OOP design
+
+###### Liyao Jiang and Zhaoan Guo:
+
+- Send message between users
+  - US 05.03.01 [showing friends' mood event]
+  - Filter moods
+  - US 04.02.01 [filter mood history by emotion]
+
+###### Xiaojie Xing and Ye Wang :
+
+- Show GPS for following people's mood event
+- Show different color for different mood
+- Show Emocition the map
+- US 06.01.01 [add location]
+- US 06.02.01 [map my mood events]
+- US 06.03.01 [map friends' mood event]
+
+###### Xianda Xu and Shixiong Gao:
+
+- Require permission to access Camera
+
+- Save Image to Gallery then upload to  firebase
+
+- US 02.02.01 [add photograph as explanation]
+
+  s
