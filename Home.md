@@ -101,7 +101,9 @@ Ye Wang        ye7@ualberta.ca
 ###### Xianda Xu:
 
 - Research navigation drawer to access user information
+- Add toolbar
 - Update Sprint Planning Document
+
 ###### Zhaoan Guo:
 - Start Design user related classes with Liyao Jiang
 
@@ -221,11 +223,14 @@ Ye Wang        ye7@ualberta.ca
 - Fixed the follow list for new registered users, so that follower and following number can be empty.
   - US 03.01.01 [add profile]
 - Update Sprint Planning Document
-- Able to upload image
+- Upgrade the headers with toolbar
 
 ###### Xianda Xu and Shixiong Gao:
 
 - Able to get permission to local storage
+- Create photograph field for firebase
+- Set up the Firebase Storage
+- Able to choose the file from local
 
 ##### Sprint 5 (Lab Week 11):
 
@@ -244,17 +249,18 @@ Ye Wang        ye7@ualberta.ca
 
 ###### Xiaojie Xing and Ye Wang :
 
-- Change UML in Add activity to include location information 
+- Change Add activity to include location information 
 - Setup Google Map API
 - Able to get current location
 - Create basic marker on map
 
 ###### Xianda Xu and Shixiong Gao:
 
-- Able to push url to database
-- Show image in view activity
-- Implement deletion functionality from Database
-- Able to retrieve image from Database
+- Show image in add activity and edit fragment
+- Able to push mood event with url to database
+- Implement deletion functionality of photo from Database and Storage
+- Able to retrieve image from Storage
+- Display the photograph of following mood event
 
 ##### Sprint 6 (Lab Week 12):
 
@@ -266,6 +272,7 @@ Ye Wang        ye7@ualberta.ca
 
 ###### Liyao Jiang and Zhaoan Guo:
 
+- Update UML
 - Send message between users
   - US 05.03.01 [showing friends' mood event]
   - Filter moods
@@ -274,8 +281,11 @@ Ye Wang        ye7@ualberta.ca
 ###### Xiaojie Xing and Ye Wang :
 
 - Show GPS for following people's mood event
-- Show different color for different mood
-- Show Emocition the map
+- Show different colors for different moods on map
+- Show Emoticon the map
+- Upgrade the self activity UI 
+- Testing
+- Organizing the code
 - US 06.01.01 [add location]
 - US 06.02.01 [map my mood events]
 - US 06.03.01 [map friends' mood event]
@@ -283,9 +293,9 @@ Ye Wang        ye7@ualberta.ca
 ###### Xianda Xu and Shixiong Gao:
 
 - Require permission to access Camera
-
-- Save Image to Gallery then upload to  firebase
-
+- Take photo
+- Save Image to Gallery then upload to Firebase Storage
+- Maintain photo icon
+- Testing
+- Organizing the code
 - US 02.02.01 [add photograph as explanation]
-
-  s
